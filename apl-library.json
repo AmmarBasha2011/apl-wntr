@@ -1,20 +1,20 @@
 {
-  "name": "wntr",
-  "package": "wntr",
-  "version": "1.0.0",
-  "title": "مكتبة wntr — مكتبة wntr للغة APL للغة APL",
-  "description": "مكتبة wntr للغة APL. كلمات عربية للغة APL تلف حزمة wntr.",
-  "entry": "wntr_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "wntr"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "wntr"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-wntr"
+ "name": "wntr",
+ "package": "wntr",
+ "version": "1.0.0",
+ "title": "مكتبة wntr للغة APL",
+ "description": "مكتبة wntr للغة APL. كلمات عربية للغة APL تلف حزمة wntr.",
+ "entry": "wntr_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "wntr"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "wntr"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-wntr"
 }
