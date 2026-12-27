@@ -1,20 +1,21 @@
 {
- "name": "wntr",
- "package": "wntr",
- "version": "1.0.0",
- "title": "مكتبة wntr للغة APL",
- "description": "محاكاة شبكات المياه وتحليل صمودها بأسماء عربية: الأنابيب والرسوم.",
- "entry": "wntr_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "wntr"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "wntr"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-wntr"
+  "name": "wntr",
+  "package": "wntr",
+  "version": "1.0.0",
+  "title": "مكتبة wntr للغة APL",
+  "description": "محاكاة شبكات المياه وتحليل صمودها بأسماء عربية: الأنابيب والرسوم. six (~10 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
+  "entry": "wntr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wntr",
+    "six"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wntr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wntr"
 }
