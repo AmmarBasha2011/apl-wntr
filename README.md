@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة wntr للغة APL
 
 مكتبة wntr للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wntr`.
